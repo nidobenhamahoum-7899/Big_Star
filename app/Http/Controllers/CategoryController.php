@@ -7,6 +7,11 @@ use App\Models\Produit;
 
 class CategoryController extends Controller
 {
+    public function index()
+    {
+        $categories = Category::withCount('produits')->get();
+        return view('categories.index', compact('categories'));
+    }
     public function show($id)
     {
         $category = Category::withCount('produits')->findOrFail($id);

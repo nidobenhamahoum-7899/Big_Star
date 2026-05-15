@@ -14,17 +14,18 @@ use App\Http\Controllers\Admin\OrderController as AdminOrderController;
 use App\Http\Controllers\Admin\UserController as AdminUserController;
 use App\Http\Controllers\Admin\LivraisonController as AdminLivraisonController;
 use App\Http\Controllers\Admin\CategoryController as AdminCategoryController;
+use App\Http\Controllers\LandingController;
 
 /*
 |--------------------------------------------------------------------------
 | Public Routes (Everyone can access)
 |--------------------------------------------------------------------------
 */
-Route::get('/', [ProductController::class, 'index'])->name('home');
+Route::get('/', [LandingController::class, 'index'])->name('home');
 Route::get('/products', [ProductController::class, 'index'])->name('products.index');
 Route::get('/products/{id}', [ProductController::class, 'show'])->name('products.show');
 Route::get('/categories/{id}', [CategoryController::class, 'show'])->name('categories.show');
-
+Route::get('/categories', [CategoryController::class, 'index'])->name('categories.index');
 /*
 |--------------------------------------------------------------------------
 | Breeze Dashboard Route
@@ -41,6 +42,10 @@ Route::get('/dashboard', function () {
 */
 Route::middleware(['auth'])->group(function () {
     
+    Route::get('/cart/count', function() {
+        $cart = session()->get('cart', []);
+        return response()->json(['count' => count($cart)]);
+    });
     // Profile Routes (Using Breeze's ProfileController)
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
