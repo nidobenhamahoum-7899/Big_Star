@@ -33,19 +33,23 @@ class RegisteredUserController extends Controller
         $request->validate([
             'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'string', 'lowercase', 'email', 'max:255', 'unique:'.User::class],
+            'tel' => ['nullable', 'string', 'max:20'], // Added phone field
             'password' => ['required', 'confirmed', Rules\Password::defaults()],
         ]);
 
         $user = User::create([
             'name' => $request->name,
             'email' => $request->email,
+            'tel' => $request->tel, // Save phone number
             'password' => Hash::make($request->password),
+            'is_admin' => false, // Default to false for new registrations
         ]);
 
         event(new Registered($user));
 
         Auth::login($user);
 
+        // Regular users go to user dashboard
         return redirect(route('dashboard', absolute: false));
     }
 }

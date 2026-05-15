@@ -2,48 +2,57 @@
 
 namespace App\Models;
 
-// use Illuminate\Contracts\Auth\MustVerifyEmail;
-use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class User extends Authenticatable
 {
-    /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
-
-    /**
-     * The attributes that are mass assignable.
-     *
-     * @var list<string>
-     */
+    
     protected $fillable = [
         'name',
+        'tel',
         'email',
         'password',
+        'wilaya_id',
+        'commune_id'
     ];
-
-    /**
-     * The attributes that should be hidden for serialization.
-     *
-     * @var list<string>
-     */
+    
     protected $hidden = [
         'password',
         'remember_token',
     ];
-
-    /**
-     * Get the attributes that should be cast.
-     *
-     * @return array<string, string>
-     */
-    protected function casts(): array
+    
+    protected $casts = [
+        'email_verified_at' => 'datetime',
+    ];
+    
+    // Relationships
+    public function wilaya(): BelongsTo
     {
-        return [
-            'email_verified_at' => 'datetime',
-            'password' => 'hashed',
-        ];
+        return $this->belongsTo(Wilaya::class);
     }
+    
+    public function commune(): BelongsTo
+    {
+        return $this->belongsTo(Commune::class);
+    }
+    
+    public function commandes(): HasMany
+    {
+        return $this->hasMany(Commande::class);
+    }
+    
+    public function stars(): HasMany
+    {
+        return $this->hasMany(Star::class);
+    }
+    
+    
+    
+    
+    
 }

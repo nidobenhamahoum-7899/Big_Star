@@ -2,59 +2,68 @@
 
 namespace App\Http\Controllers;
 
-use App\Http\Requests\ProfileUpdateRequest;
-use Illuminate\Http\RedirectResponse;
+use App\Models\User;
+use App\Models\Wilaya;
+use App\Models\Commune;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Auth;
-use Illuminate\Support\Facades\Redirect;
-use Illuminate\View\View;
+use Illuminate\Support\Facades\Hash;
 
 class ProfileController extends Controller
 {
-    /**
-     * Display the user's profile form.
-     */
-    public function edit(Request $request): View
+    public function index()
     {
-        return view('profile.edit', [
-            'user' => $request->user(),
-        ]);
+        $user = auth()->user()->load(['wilaya', 'commune']);
+        $wilayas = Wilaya::all();
+        $communes = Commune::where('wilaya_id', $user->wilaya_id)->get();
+        
+        $ordersCount = $user->commandes()->count();
+        $reviewsCount = $user->stars()->count();
+        
+        return view('profile.index', compact('user', 'wilayas', 'communes', 'ordersCount', 'reviewsCount'));
     }
-
-    /**
-     * Update the user's profile information.
-     */
-    public function update(ProfileUpdateRequest $request): RedirectResponse
+    
+    public function update(Request $request)
     {
-        $request->user()->fill($request->validated());
-
-        if ($request->user()->isDirty('email')) {
-            $request->user()->email_verified_at = null;
+        $user = auth()->user();
+        
+        $request->validate([
+            'name' => 'required|string|max:255',
+            'tel' => 'required|string|max:20',
+            'email' => 'required|string|email|max:255|unique:users,email,' . $user->id,
+            'wilaya_id' => 'nullable|exists:wilayas,id',
+            'commune_id' => 'nullable|exists:communes,id'
+        ]);
+        
+        $user->update([
+            'name' => $request->name,
+            'tel' => $request->tel,
+            'email' => $request->email,
+            'wilaya_id' => $request->wilaya_id,
+            'commune_id' => $request->commune_id
+        ]);
+        
+        return redirect()->route('profile.index')
+            ->with('success', 'Profile updated successfully!');
+    }
+    
+    public function updatePassword(Request $request)
+    {
+        $request->validate([
+            'current_password' => 'required|string',
+            'password' => 'required|string|min:8|confirmed'
+        ]);
+        
+        $user = auth()->user();
+        
+        if (!Hash::check($request->current_password, $user->password)) {
+            return back()->withErrors(['current_password' => 'Current password is incorrect!']);
         }
-
-        $request->user()->save();
-
-        return Redirect::route('profile.edit')->with('status', 'profile-updated');
-    }
-
-    /**
-     * Delete the user's account.
-     */
-    public function destroy(Request $request): RedirectResponse
-    {
-        $request->validateWithBag('userDeletion', [
-            'password' => ['required', 'current_password'],
+        
+        $user->update([
+            'password' => Hash::make($request->password)
         ]);
-
-        $user = $request->user();
-
-        Auth::logout();
-
-        $user->delete();
-
-        $request->session()->invalidate();
-        $request->session()->regenerateToken();
-
-        return Redirect::to('/');
+        
+        return redirect()->route('profile.index')
+            ->with('success', 'Password updated successfully!');
     }
 }

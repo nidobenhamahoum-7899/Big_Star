@@ -1,0 +1,344 @@
+[
+    {
+        "WILAYA": "ADRAR",
+        "TARIF": 1400.0,
+        "STOP DESK": 970.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "CHLEF",
+        "TARIF": 920.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "LAGHOUAT",
+        "TARIF": 950.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "OUM EL BOUAGHI",
+        "TARIF": 650.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BATNA",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BEJAIA",
+        "TARIF": 950.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BISKRA",
+        "TARIF": 1100.0,
+        "STOP DESK": 620.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BECHAR",
+        "TARIF": 750.0,
+        "STOP DESK": 720.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BLIDA",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BOUIRA",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TAMANRASSET",
+        "TARIF": 1600.0,
+        "STOP DESK": 1120.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TEBESSA",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TLEMCEN",
+        "TARIF": 900.0,
+        "STOP DESK": 570.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TIARET",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TIZI-OUZOU",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "ALGER",
+        "TARIF": 600.0,
+        "STOP DESK": 470.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "DJELFA",
+        "TARIF": 950.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "JIJEL",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "SETIF",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "SAIDA",
+        "TARIF": 800.0,
+        "STOP DESK": 570.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "SKIKDA",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "SIDI BEL ABBES",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "ANNABA",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "GUELMA",
+        "TARIF": 500.0,
+        "STOP DESK": 420.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "CONSTANTINE",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "MEDEA",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "MOSTAGANEM",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "MSILA",
+        "TARIF": 800.0,
+        "STOP DESK": 620.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "MASCARA",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "OUARGLA",
+        "TARIF": 1000.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "ORAN",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "EL BAYADH",
+        "TARIF": 1100.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "ILLIZI",
+        "TARIF": null,
+        "STOP DESK": null,
+        "ANNULE": null
+    },
+    {
+        "WILAYA": "BORDJ BOU ARRERIDJ",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BOUMERDES",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "EL TARF",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TINDOUF",
+        "TARIF": null,
+        "STOP DESK": null,
+        "ANNULE": null
+    },
+    {
+        "WILAYA": "TISSEMSILT",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "EL OUED",
+        "TARIF": 1000.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "KHENCHELA",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "SOUK AHRAS",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TIPAZA",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "MILA",
+        "TARIF": 700.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "AIN DEFLA",
+        "TARIF": 750.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "NAAMA",
+        "TARIF": 1100.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "AIN TEMOUCHENT",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "GHARDAIA",
+        "TARIF": 950.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "RELIZANE",
+        "TARIF": 800.0,
+        "STOP DESK": 520.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "TIMIMOUN",
+        "TARIF": 1400.0,
+        "STOP DESK": null,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "BORDJ BADJI MOKHTAR",
+        "TARIF": null,
+        "STOP DESK": null,
+        "ANNULE": null
+    },
+    {
+        "WILAYA": "BOUIRIED",
+        "TARIF": 950.0,
+        "STOP DESK": 620.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "IN SALAH",
+        "TARIF": 1600.0,
+        "STOP DESK": null,
+        "ANNULE": 250.0
+    },
+    {
+        "WILAYA": "IN GUEZZAM",
+        "TARIF": 1600.0,
+        "STOP DESK": null,
+        "ANNULE": 250.0
+    },
+    {
+        "WILAYA": "TOUGGOURT",
+        "TARIF": 950.0,
+        "STOP DESK": 670.0,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "DJANET",
+        "TARIF": null,
+        "STOP DESK": null,
+        "ANNULE": null
+    },
+    {
+        "WILAYA": "M'GHAIR",
+        "TARIF": 950.0,
+        "STOP DESK": null,
+        "ANNULE": 200.0
+    },
+    {
+        "WILAYA": "EL MENIA",
+        "TARIF": 1000.0,
+        "STOP DESK": null,
+        "ANNULE": 200.0
+    }
+]
