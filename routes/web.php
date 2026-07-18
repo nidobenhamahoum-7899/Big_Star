@@ -20,7 +20,7 @@ use App\Http\Controllers\Admin\CategoryController as AdminCategoryController;
 | Public Routes (Everyone can access)
 |--------------------------------------------------------------------------
 */
-Route::get('/', [ProductController::class, 'index'])->name('home');
+//Route::get('/', [ProductController::class, 'index'])->name('home');
 Route::get('/products', [ProductController::class, 'index'])->name('products.index');
 Route::get('/products/{id}', [ProductController::class, 'show'])->name('products.show');
 Route::get('/categories/{id}', [CategoryController::class, 'show'])->name('categories.show');
@@ -34,6 +34,9 @@ Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
 
+Route::get('/', function () {
+    return view('welcome');
+});
 /*
 |--------------------------------------------------------------------------
 | Protected Routes (Only logged-in users)
